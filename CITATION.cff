@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use this computational study."
+title: "Monty Hall: A Computational Investigation"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Harshit
+repository-code: "https://github.com/harshit2k9/Monty-Hall-Paradox-Simulator"
+abstract: "A reproducible computational investigation of conditional probability, host information, Monte Carlo convergence, and decision strategies."
+keywords: [Monty Hall problem, conditional probability, Monte Carlo simulation, statistical inference]
