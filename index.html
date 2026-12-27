@@ -1,16 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Find The Elephant!</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8" />
-
-  </head>
-  <body>
-    Find The Elephant!
-    <div id="doors"></div>
-    <script src="script.js"></script>
-  </body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020"><meta name="description" content="Play the Monty Hall problem and explore the probability behind switching doors."><title>Monty Hall — The probability game</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><main class="layout"><header class="top"><a class="brand" href="./"><span class="mark">M</span> MONTY HALL <i>/ LAB</i></a><span class="tag">PROBABILITY · INTERACTIVE</span></header>
+<section class="hero"><p class="eyebrow">A CLASSIC IN PROBABILITY</p><h1>Stay or <span>switch?</span></h1><p class="lead">Three doors. One prize. A decision that changes your odds.</p></section>
+<section class="game"><div class="game-head"><div><p class="eyebrow">YOUR TURN</p><h2 id="step-title">Choose a door</h2></div><span class="step" id="step-count">01 / 03</span></div>
+<p class="instruction" id="instruction">Pick one of the three doors. Your choice is kept private.</p>
+<div class="doors" id="doors" aria-label="Three doors"><button class="door" data-door="0" aria-label="Choose door 1"><span class="door-number">01</span><span class="door-icon">?</span><span class="door-label">DOOR ONE</span></button><button class="door" data-door="1" aria-label="Choose door 2"><span class="door-number">02</span><span class="door-icon">?</span><span class="door-label">DOOR TWO</span></button><button class="door" data-door="2" aria-label="Choose door 3"><span class="door-number">03</span><span class="door-icon">?</span><span class="door-label">DOOR THREE</span></button></div>
+<div class="actions" id="decision-actions" hidden><button class="btn primary" id="switch-btn">Switch door ↗</button><button class="btn secondary" id="stay-btn">Stay with my door</button></div>
+<div class="outcome" id="outcome" aria-live="polite" hidden></div><button class="btn reset" id="again-btn" hidden>Play another round ↻</button>
+</section>
+<section class="insight"><div><p class="eyebrow">THE BIG IDEA</p><h2>Why switching works</h2><p>After the host reveals a losing door, your original pick still has a 1-in-3 chance. The other unopened door carries the remaining 2-in-3 probability.</p></div><div class="probability"><div><span>STAY</span><strong>⅓</strong><small>Win probability</small></div><div><span>SWITCH</span><strong>⅔</strong><small>Win probability</small></div></div></section>
+<section class="simulation"><div><p class="eyebrow">BEYOND ONE ROUND</p><h2>Run a simulation</h2><p>Play 1,000 independent games with each strategy to compare the long-run results.</p></div><button class="btn primary" id="simulate-btn">Run 1,000 games ↗</button><div class="sim-results" id="sim-results" aria-live="polite"><span>Results will appear here.</span></div></section>
+<footer><span>MONTY HALL / PROBABILITY LAB</span><span>LEARN BY PLAYING</span></footer></main></body></html>
